@@ -1,0 +1,19 @@
+{#
+/**
+ * @file
+ * Default theme implementation for quantity plus/minus wrapper.
+ *
+ * Available variables:
+ * - element: The form element (input type=number).
+ * - min: Minimum quantity value.
+ * - max: Maximum quantity value (optional).
+ * - step: Step value for increment/decrement.
+ */
+#}
+<div class="quantity-plus-minus-wrapper">
+  <button type="button" class="quantity-btn quantity-minus" aria-label="{{ 'Уменьшить количество'|t }}">&minus;</button>
+    <span>
+      {{  kint(element) }}
+    </span>
+  <button type="button" class="quantity-btn quantity-plus" aria-label="{{ 'Увеличить количество'|t }}">&plus;</button>
+</div>

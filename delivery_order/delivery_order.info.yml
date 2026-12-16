@@ -1,0 +1,9 @@
+name: 'Delivery custom order'
+type: module
+description: 'Module for cart and order process modification'
+package: Custom
+core_version_requirement: ^10 || ^11
+dependencies:
+  - commerce:commerce_cart
+  - commerce:commerce_order
+  - commerce:commerce_product

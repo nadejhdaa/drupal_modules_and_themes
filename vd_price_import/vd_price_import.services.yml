@@ -1,0 +1,3 @@
+services:
+  vd_price_import.csv_parser:
+    class: Drupal\vd_price_import\Service\CsvParser

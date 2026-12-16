@@ -1,0 +1,4 @@
+services:
+  onigiri_utility.string_generator:
+    class: Drupal\onigiri_utility\StringGenerator
+    arguments: ['@language_manager', '@pathauto.alias_cleaner']

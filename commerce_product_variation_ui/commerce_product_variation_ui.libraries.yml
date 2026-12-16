@@ -1,0 +1,14 @@
+variation_selector:
+  js:
+    js/variation-selector.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+    - core/drupalSettings
+
+variation_cart:
+  js:
+    js/variation-cart.js: {}
+  dependencies:
+    - core/drupal
+    - core/once

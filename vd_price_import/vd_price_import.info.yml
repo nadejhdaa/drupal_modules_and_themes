@@ -1,0 +1,9 @@
+name: Price import
+type: module
+description: 'Импорт услуг и цен из CSV через Batch API.'
+core_version_requirement: ^10 || ^11
+package: Custom
+dependencies:
+  - drupal:node
+  - drupal:file
+  - commerce:commerce_product

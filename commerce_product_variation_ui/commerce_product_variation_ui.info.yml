@@ -1,0 +1,10 @@
+name: Commerce Product Variation UI
+type: module
+description: 'Separate product variation selectors and add-to-cart form.'
+core_version_requirement: ^11
+package: Commerce
+dependencies:
+  - drupal:commerce_order
+  - drupal:commerce_cart
+  - drupal:commerce_product
+  - drupal:commerce_promotion

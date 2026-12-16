@@ -1,0 +1,9 @@
+name: VD Commerce Product Menu
+type: module
+description: VBO actions for managing Commerce product links in the main menu.
+core_version_requirement: ^11
+package: Custom
+dependencies:
+  - drupal:menu_link_content
+  - commerce:commerce_product
+  - views_bulk_operations:views_bulk_operations

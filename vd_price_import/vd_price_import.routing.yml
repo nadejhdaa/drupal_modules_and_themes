@@ -1,0 +1,7 @@
+price_import.form:
+  path: '/admin/commerce/products/price-import'
+  defaults:
+    _form: '\Drupal\vd_price_import\Form\PriceImportForm'
+    _title: 'Импорт цен'
+  requirements:
+    _permission: 'import service prices'

@@ -1,0 +1,10 @@
+delivery-sidebar-cart:
+  version: 1.x
+  js:
+    js/delivery-sidebar-cart.js: {}
+  dependencies:
+  - core/drupal
+  - core/drupal.ajax
+  - core/drupal.dialog.ajax
+  - core/jquery
+  - core/once

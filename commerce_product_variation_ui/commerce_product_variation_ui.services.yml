@@ -1,0 +1,9 @@
+services:
+  commerce_product_variation_ui.resolver:
+    class: Drupal\commerce_product_variation_ui\VariationResolver
+  commerce_product_variation_ui.product_service:
+    class: Drupal\commerce_product_variation_ui\ProductService
+    arguments: ['@entity_type.manager']
+ 
+
+ 

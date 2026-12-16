@@ -1,0 +1,19 @@
+commerce_product_variation_ui.product_modal:
+  path: '/product/{commerce_product}/modal'
+  defaults:
+    _controller: '\Drupal\commerce_product_variation_ui\Controller\ProductModalController::view'
+    _title: 'Product'
+  requirements:
+    _entity_access: 'commerce_product.view'
+  options:
+    parameters:
+      commerce_product:
+        type: entity:commerce_product
+
+commerce_product_variation_ui.product_variation_actions:
+  path: 'product-variation-actions'
+  defaults:
+    _title: 'Product Variation Actions'
+    _controller: '\Drupal\commerce_product_variation_ui\Controller\CommerceProductVariationUiController'
+  requirements:
+    _permission: 'access content'

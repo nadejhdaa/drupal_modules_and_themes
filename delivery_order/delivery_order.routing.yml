@@ -1,0 +1,15 @@
+delivery_order.update_quantity:
+  path: '/delivery-order/update-quantity'
+  defaults:
+    _controller: '\Drupal\delivery_order\Controller\CartActionsController::updateQuantity'
+  requirements:
+    _permission: 'access content' 
+  methods: [POST]
+
+delivery_order.delete_order_item:
+  path: '/delivery-order/delete-order-item'
+  defaults:
+    _controller: '\Drupal\delivery_order\Controller\CartActionsController::deleteOrderItem'
+  requirements:
+    _permission: 'access content' 
+  methods: [POST]

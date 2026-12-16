@@ -1,0 +1,7 @@
+name: 'Vd commerce product variation auto sku'
+type: module
+description: 'Custom SKU'
+package: Custom
+core_version_requirement: ^10 || ^11
+dependencies:
+  - commerce_autosku:commerce_autosku

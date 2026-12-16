@@ -1,0 +1,33 @@
+<?php
+
+use Drupal\image\Entity\ImageStyle;
+
+/**
+ * Проверяет, сгенерирован ли производный файл для стиля изображения.
+ *
+ * @param string $style_name
+ *   Машинное имя стиля изображения (например, 'thumbnail', 'large').
+ * @param string $original_uri
+ *   URI оригинального изображения (например, 'public://images/photo.jpg').
+ *
+ * @return bool
+ *   TRUE, если производный файл существует, FALSE в противном случае.
+ */
+function onigiri_utility_is_image_style_generated(string $style_name, string $original_uri) {
+  // 1. Загружаем сущность стиля изображения.
+  $style = ImageStyle::load($style_name);
+
+  if (!$style) {
+    // Стиль с таким именем не существует.
+    return FALSE;
+  }
+
+  // 2. Получаем URI, по которому должен находиться производный файл.
+  // Метод buildUri() вычисляет путь, но не создает файл.
+  $derivative_uri = $style->buildUri($original_uri);
+ 
+  // 3. Проверяем, существует ли файл физически.
+  if(!file_exists($derivative_uri)) {
+    return $style->createDerivative($original_uri, $derivative_uri);
+  };
+}

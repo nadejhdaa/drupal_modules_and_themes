@@ -1,0 +1,7 @@
+name: 'onigiri_utility'
+type: module
+description: 'Usefull utilities'
+package: Custom
+core_version_requirement: ^10 || ^11
+dependencies:
+  - pathauto:pathauto
